@@ -1,16 +1,24 @@
 # 鄭碼
 
-配方： ℞ **lotem/rime-zhengma**
+配方：℞ **`lotem/rime-zhengma`**
 
-[Rime](http://rime.im) 鄭碼輸入方案
+[Rime](https://rime.im) 鄭碼輸入方案
 
 改编自 [ibus-table-zhengma](https://github.com/acevery/ibus-table-zhengma)
 
 ## 安裝
 
-[東風破](https://github.com/rime/plum) 安裝口令： `bash rime-install lotem/rime-zhengma`
+使用 [東風破 /plum/](https://github.com/rime/plum) 安裝：
 
-授權條款：見 [COPYING](COPYING)
+```sh
+rime install lotem/rime-zhengma --frontend auto
+```
+
+安裝後按需將方案加入方案列表並重新部署。更多用法，請參閱 [東風破](https://github.com/rime/plum)、[配方文檔](https://github.com/rime/home/wiki/Recipes)。更多配方見 [rime.im/recipes](https://rime.im/recipes/)。
+
+## 授權條款
+
+見 [COPYING](COPYING)
 
 ## 介紹
 
